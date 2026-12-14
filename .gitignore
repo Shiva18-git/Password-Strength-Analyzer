@@ -1,0 +1,5 @@
+*.exe
+*.out
+password
+.DS_Store
+.vscode/
